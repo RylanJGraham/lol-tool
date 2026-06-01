@@ -1,0 +1,45 @@
+{
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "bundle": {
+    "active": true,
+    "category": "Game",
+    "copyright": "Nexus Overlay Team",
+
+    "longDescription": "Nexus V2 - Professor on Steroids. Full-featured League of Legends companion with AI draft coach, real-time game analysis, and Vanguard-safe overlay.",
+    "shortDescription": "Nexus Overlay",
+    "targets": ["msi", "nsis"],
+    "windows": {
+      "certificateThumbprint": null,
+      "digestAlgorithm": "sha256",
+      "timestampUrl": "http://timestamp.digicert.com"
+    }
+  },
+  "identifier": "com.nexus.overlay",
+  "productName": "Nexus Overlay",
+  "version": "2.0.0",
+  "app": {
+    "windows": [
+      {
+        "title": "NexusOverlay",
+        "width": 1920,
+        "height": 1080,
+        "resizable": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "decorations": false,
+        "skipTaskbar": true,
+        "visible": true,
+        "focus": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' https://ddragon.leagueoflegends.com https://raw.communitydragon.org data:; connect-src 'self' https://127.0.0.1:2999 ws://localhost:* wss://localhost:*; script-src 'self'; style-src 'self' 'unsafe-inline'",
+      "capabilities": ["default"]
+    }
+  }
+}
